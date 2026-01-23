@@ -1,5 +1,5 @@
 
-# 📚 LangChain RAG Tutorials
+# 📚 RAG with Pytorch, HuggingFace and LangChain Tutorials
 
 A collection of hands‑on Jupyter notebooks demonstrating essential **Retrieval‑Augmented Generation (RAG)** workflows using **LangChain**.  
 These tutorials walk through the core building blocks of modern RAG systems: loading data, chunking, embedding, vector search, retrieval strategies, and end‑to‑end pipelines with different frameworks.
